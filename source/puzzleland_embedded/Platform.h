@@ -19,8 +19,13 @@
 //PlatformDevice.h includes: how much buffer fits depends on the device. PlatformESPboy.h
 //describes the modes. A build can also set it itself
 
-//bytes of save storage the game uses, every save and load goes through one block this size
-#define PLATFORM_STORAGE_SIZE 768
+//bytes of save storage the game uses, every save and load goes through one block this size. The
+//record is 8 bytes (see savestate.cpp), so 32 leaves room. Keep it small: the CHGame keeps its
+//block in one 256 byte flash page beside a 12 byte stamp, and with 768 it did not fit two pages
+//either, so the CHGame saved nothing at all and the sound settings were gone after every restart.
+//The other devices read the first PLATFORM_STORAGE_SIZE bytes of the save they already have,
+//which is where the record is, so an older save still loads
+#define PLATFORM_STORAGE_SIZE 32
 
 // ===========================================================================
 // The device
