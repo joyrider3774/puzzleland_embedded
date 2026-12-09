@@ -6,9 +6,9 @@ Puzzle Land is a remake of the Game Boy game Daedalian Opus, known as Puzzle Roa
 ## Screenshots
 The game at twice its own 128x128:
 
-| Title screen | In game |
-| --- | --- |
-| ![Puzzle Land title screen](metadata/screenshots/title.png) | ![Puzzle Land in game](metadata/screenshots/ingame.png) |
+| Title screen | In game | Box art |
+| --- | --- | --- |
+| ![Puzzle Land title screen](metadata/screenshots/title.png) | ![Puzzle Land in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Puzzle Land box art" width="256"> |
 
 ## Game Features:
 - 36 Rooms
