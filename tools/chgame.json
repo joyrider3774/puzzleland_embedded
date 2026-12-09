@@ -8,5 +8,13 @@
   "license": "MIT",
   "url": "https://github.com/joyrider3774/puzzleland_embedded",
   "sourceUrl": "https://github.com/joyrider3774/puzzleland_embedded",
-  "sdcard": "sdcard"
+  "sdcard": "sdcard",
+  "buttons": [
+    {"control": "D-pad", "action": "Move hand and piece"},
+    {"control": "A", "action": "Confirm / pick up or drop"},
+    {"control": "B", "action": "Back"},
+    {"control": "Hold B + Up", "action": "Rotate piece"},
+    {"control": "Hold B + Left/Right", "action": "Flip piece"},
+    {"control": "Hold START", "action": "Back to game menu"}
+  ]
 }
