@@ -171,7 +171,7 @@ static_assert((SKIN_IMAGE(blockactiveimage_width) == BlockWidth) && (SKIN_IMAGE(
               (SKIN_IMAGE(border4_width) == BlockWidth) && (SKIN_IMAGE(border4_height) == BlockHeight) &&
               (SKIN_IMAGE(border5_width) == BlockWidth) && (SKIN_IMAGE(border5_height) == BlockHeight) &&
               (SKIN_IMAGE(border6_width) == BlockWidth) && (SKIN_IMAGE(border6_height) == BlockHeight) &&
-              (SKIN_IMAGE(border7_width) == BlockWidth) && (SKIN_IMAGE(border7_height) == BlockHeight) &&
+              (SKIN_IMAGE(border7_width) == BlockWidth) && (SKIN_IMAGE(border7_height) == BlockHeight),
 			  "a border or block image of the skin is not 12x12");
 static_assert((SKIN_IMAGE(stageblock1_width) == stageBlock1Width) && (SKIN_IMAGE(stageblock1_height) == stageBlock1Height) &&
               (SKIN_IMAGE(stageblock2_width) == stageBlock2Width) && (SKIN_IMAGE(stageblock2_height) == stageBlock2Height) &&
